@@ -1,3 +1,5 @@
+La loi normal est une distribution continue multivariée
+
 <img src="https://latex.codecogs.com/gif.latex?X&space;\sim&space;N(\mu,&space;\sigma^2)" title="X \sim N(\mu, \sigma^2)" />
 
 Support
