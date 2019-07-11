@@ -1,7 +1,8 @@
-# Distributions Continues
-[normal](https://github.com/alec42/distributacalcul/wiki/Loi-Normal)
+## Distributions Continues
 
-# Distributions Discrètes
+* [normal](https://github.com/alec42/distributacalcul/wiki/Loi-Normal)
 
-# Distributions Composées
+## Distributions Discrètes
+
+## Distributions Composées
 
